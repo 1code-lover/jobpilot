@@ -12,6 +12,8 @@ import { fmtClock, fmtNumber } from "@/utils/format";
 import { radius, typeScale } from "@/theme/tokens";
 import { deliverApi, jobsApi, type DeliverStartBody } from "@/api/platform";
 import { matchApi } from "@/api/shared";
+import { JobDetailDrawer } from "@/components/data/JobDetailDrawer";
+import type { JobDetail } from "@/api/dto";
 
 /** 匹配结果行（`analysis.matches[]` + 出门补的招呼冷却字段）。 */
 interface MatchRow {
